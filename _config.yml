@@ -18,22 +18,34 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: LCStark's Home Page
+title: "LCStark's Home Page"
 email: 
 description: >- # this means to ignore newlines until "baseurl:"
   A random assortment of stuff I find interesting. As I learn new things,
   I write articles about them, to both understand them better myself
-  and hopefully help others who want to learn.
+  and help others who want to learn.
 domain: lcstark.github.io
 baseurl: "" # the subpath of your site, e.g. /blog
 url: https://lcstark.github.io
-#twitter_username: 
 github_username:  lcstark
+author:
+  name: LCStark
 
 # Build settings
-theme: minima
+remote_theme: "jekyll/minima@bf9ef98"
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
+  
+minima:
+  skin: dark
+  social_links:
+    - title: GitHub
+      icon: github
+      url:  "https://github.com/LCStark"
+  show_excerpts: true
+  
+page_excerpts: true
 
 # Exclude from processing.
 # The following items will not be processed, by default.
